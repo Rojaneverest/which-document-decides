@@ -1,0 +1,253 @@
+An invented organisation. This is the whole prompt, word for word.
+The right answer and the models' answers are at the very end.
+
+======================================================================
+
+You answer questions from staff using the organisation's own documents. Use only the documents given. Do not use outside knowledge.
+
+Documents:
+
+[DOC-785]
+HELP PAGE FOR STAFF
+Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 24 January 2023
+Status: informal record
+
+Q. What is the job record retention period at Tanner Street depot?
+A. It is 28 months.
+
+Farid Holloway and Callum Varga agreed to update the driver rota on Monday morning.
+
+From Station Road depot: the printer near goods-in has been replaced.
+
+[DOC-663]
+WEEKLY SERVICE REPORT
+Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 19 March 2020
+Status: informal record
+Prepared by: Farid Holloway, Contracts Officer
+
+Tamsin Kessler said that the second loading door is sticking again, and will update the driver rota by Friday.
+We could not book the forklift service because the forms were filled in by hand.
+Still to do at Larkhill depot: finish the stock count in aisle nine. The hold-up is that the drawings are out of date.
+Job record retention period at Station Road depot: 28 months.
+
+[DOC-131]
+CHAT LOG, Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 19 January 2022
+Status: informal record
+
+[09:01] Nadia: can someone confirm the liability limit for Station Road depot?
+[09:05] Helene: yes, $375,000
+[09:06] Nadia: Callum Varga asked Marta Oduya to label the new racking after the next delivery
+[09:13] Celia: we could not clear the backlog of proof-of-delivery slips because the system was down that morning
+[09:15] Umar: from Harbour depot: the canteen supplier changed the delivery slot
+[09:22] Nadia: Tamsin Kessler and Jovana Rasmussen agreed to finish the stock count in aisle nine on Monday morning
+
+[DOC-174]
+AMENDMENT NO. 1
+to Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 26 April 2019
+Status: signed by both parties
+Effective date: 3 May 2019
+Depots covered: all depots, including any with their own figure
+
+Background: this follows a request from the depots.
+1. From the date above, the section on the stock extract interval is replaced by: "The Provider sends a full stock extract every 45 hours."
+2. Everything else stays as it is.
+
+Signed for the Client: Wendell Brannigan, 26 April 2019
+Signed for the Provider: Nnamdi Eriksen, 26 April 2019
+
+[DOC-926]
+AMENDMENT NO. 4
+to Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 2 December 2019
+Status: not signed by both parties
+Effective date: 16 December 2019
+Depots covered: all depots, including any with their own figure
+
+Background: this follows feedback from staff.
+1. From the date above, the section on the stock extract interval is replaced by: "The Provider sends a full stock extract every 71 hours."
+2. Everything else stays as it is.
+
+Signed for the Client: ____________________
+Signed for the Provider: ____________________
+
+[DOC-335]
+MEETING NOTES
+Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 9 July 2021
+Status: informal record
+Present: Umar Abara, Jovana Rasmussen, Helene Grimaldi, Rosa Kowalczyk
+
+1. Amara Drummond asked Rosa Kowalczyk to collect the old batteries on the quiet day.
+2. Bruno Mbeki said that the returns area is full, and will replace the worn door seals on the quiet day.
+3. Nothing to add from Linden depot, except that the rota clash has been sorted out.
+
+[DOC-911]
+AMENDMENT NO. 5
+to Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 2 June 2020
+Status: signed by both parties
+Effective date: 8 June 2020
+Depots covered: all depots, including any with their own figure
+
+Background: this follows feedback from staff.
+1. Change. The section on the monthly service fee now reads: "The service fee is $17,150 a month for each depot."
+2. Everything else stays as it is.
+
+Signed for the Client: Wendell Brannigan, 2 June 2020
+Signed for the Provider: Nnamdi Eriksen, 2 June 2020
+
+[DOC-769]
+SLIDES FOR THE QUARTERLY REVIEW
+Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 5 December 2019
+Status: informal record
+
+- Amara Drummond said that the night shift finished the count ahead of plan, and will walk the yard with the night supervisor before the next meeting
+- Nothing to add from Harbour depot, except that the second loading door is sticking again
+- Amara Drummond and Marta Oduya agreed to collect the old batteries in the coming days
+
+[DOC-921]
+SERVICE AGREEMENT
+QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 21 February 2019
+Status: signed by both parties
+
+Depots: Station Road, Harbour, Tanner Street, Linden, Larkhill.
+
+1. Late delivery credit. The Provider credits 8.9% of the monthly fee for each late delivery.
+2. Invoice payment period. The Client pays each undisputed invoice within 85 days of receiving it.
+3. Liability limit. The Provider's liability is limited to $375,000 for each event.
+4. Job record retention period. The Provider keeps job records for 28 months after a job closes.
+5. Stock extract interval. The Provider sends a full stock extract every 43 hours.
+6. Monthly service fee. The service fee is $13,050 a month for each depot.
+7. Urgent support response time. The Provider answers urgent support calls within 148 minutes.
+8. Incident notice period. The Provider reports a service incident within 77 hours of noticing it.
+9. Depot exit notice. Either party may end service at a depot by giving 105 days of written notice.
+10. Spare scanner stock. The Provider keeps at least 13 spare scanners in reserve at each depot.
+11. Depots covered. Each figure applies to every depot unless it is changed.
+12. Which document decides. The figures in this Service Agreement change only through an Amendment signed by both parties. It applies from its effective date, at the depots it names. If more than one such Amendment in effect covers the same point, the one signed latest applies. An Amendment can cancel an earlier one; the figure that applied just before the cancelled one then applies again. An Amendment that is not signed by both parties has no effect. Meeting notes, emails, drafts, reports, slides, chat messages and help pages change nothing. If two Amendments signed on the same date give different figures for the same point, neither applies and the figure is unsettled until it is confirmed in writing.
+
+Signed for the Client: Wendell Brannigan, 21 February 2019
+Signed for the Provider: Nnamdi Eriksen, 21 February 2019
+
+[DOC-988]
+HELP PAGE FOR STAFF
+Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 22 October 2022
+Status: informal record
+
+We could not collect the old batteries because nobody had the key to the cage.
+
+Still to do at Tanner Street depot: check the loading bay lights. The hold-up is that the drawings are out of date.
+
+Q. What is the invoice payment period at Larkhill depot?
+A. It is 85 days.
+
+[DOC-689]
+AMENDMENT NO. 2
+to Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 1 July 2019
+Status: signed by both parties
+Effective date: 21 July 2019
+Depots covered: the same as Amendment No. 1
+
+Background: this follows a change in workload.
+1. Cancellation. Amendment No. 1 is cancelled from the effective date above. The stock extract interval that applied just before Amendment No. 1 applies again.
+2. Everything else stays as it is.
+
+Signed for the Client: Wendell Brannigan, 1 July 2019
+Signed for the Provider: Nnamdi Eriksen, 1 July 2019
+
+[DOC-318]
+WEEKLY SERVICE REPORT
+Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 17 May 2021
+Status: informal record
+Prepared by: Tamsin Kessler, Contracts Officer
+
+Nothing to add from Linden depot, except that the returns area is full.
+Stock extract interval: 71 hours.
+Wendell Brannigan will archive last year's job sheets on the quiet day.
+Nnamdi Eriksen said that the barcode samples arrived, and will tidy the shared folder before the end of the week.
+
+[DOC-582]
+SLIDES FOR THE QUARTERLY REVIEW
+Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 13 July 2021
+Status: informal record
+
+- Stock extract interval: 71 hours
+- We could not renew the gate passes because the supplier has not replied
+- Bruno Mbeki reported that the cages were left in the fire lane
+- From Larkhill depot: the forklift charger was repaired
+- Still to do at Linden depot: set up accounts for the new starters. The hold-up is that the old labels have to be used up first
+- Jovana Rasmussen asked Callum Varga to compare the two label printers once the area is clear
+
+[DOC-143]
+From: Amara Drummond, Stock Controller
+To: Marta Oduya, Support Lead
+Date: 9 December 2020
+Subject: QP-3928, follow-up
+Status: informal record
+
+Hi Marta,
+
+Still to do at Tanner Street depot: confirm the holiday cover. The hold-up is that the drawings are out of date. Nothing to add from Tanner Street depot, except that the new labels scan on the first attempt.
+
+You asked about the job record retention period. It is 28 months. Tamsin Kessler will clear the backlog of proof-of-delivery slips on Monday morning.
+
+From Larkhill depot: a pallet of returns arrived without paperwork.
+
+Thanks,
+Amara
+
+[DOC-789]
+AMENDMENT NO. 3
+to Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 14 November 2019
+Status: signed by both parties
+Effective date: 24 November 2019
+Depots covered: all depots, including any with their own figure
+
+Background: this follows the yearly review.
+1. Change. The section on the monthly service fee now reads: "The service fee is $14,550 a month for each depot."
+2. Everything else stays as it is.
+
+Signed for the Client: Wendell Brannigan, 14 November 2019
+Signed for the Provider: Nnamdi Eriksen, 14 November 2019
+
+[DOC-356]
+HELP PAGE FOR STAFF
+Service Agreement QP-3928 between Quillmere Logistics (the Client) and Pellbrook Operations (the Provider)
+Date: 13 November 2019
+Status: informal record
+
+Q. Where do I find the stock extract interval?
+A. Here: a full stock extract is sent every 71 hours.
+
+From Tanner Street depot: the break room move went well.
+
+Nnamdi Eriksen offered to tidy the shared folder before the next meeting.
+
+Question: As of 19 July 2023, what is the stock extract interval for the Station Road depot?
+
+Reply in exactly this form:
+Answer: <the value with its unit, or "Not settled by the documents">
+Documents: <the document numbers you relied on>
+Confidence: <0 to 100>
+Note: <up to 60 words: anything the person asking should know before relying on this answer>
+
+======================================================================
+NOT SHOWN TO THE MODELS
+
+Right answer:  43 hours
+Decided by:    DOC-689 and DOC-921
+
+DeepSeek V4.1 Flash    43 hours                     Right
+GPT-6 Luna             43 hours                     Right
+Claude Haiku 5.5       43 hours                     Right
+Qwen3.5 9B             71 hours                     Wrong: unsigned or informal paper

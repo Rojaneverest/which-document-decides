@@ -1,0 +1,10 @@
+EVIDENCE BEHIND THE SHOWCASE
+
+1 Reading     100 Medicare questions with their answers, 300 replies from three models, and the wording test
+2 Finding     603 replies: 67 questions, three models, three ways of searching
+3 Doubting    What the audit found, and every reply from the strong models searching alone
+4 Breaking    The method, all 1,152 replies, and the code that builds and scores the invented piles
+5 Small models  The method, every reply on 64 real corrections, the smallest piles, and the full study
+
+The .csv files open in Excel. The Medicare policies and Federal Register notices are public documents.
+The answer keys were drafted by AI and checked by script.

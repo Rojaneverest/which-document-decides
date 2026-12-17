@@ -1,0 +1,19 @@
+A real question, with public documents from the US Federal Register.
+
+QUESTION
+A patient left hospital on 3 October 2019. What outlier threshold applied? (The threshold is the loss a hospital must absorb
+before Medicare pays extra for an unusually costly stay.)
+
+THE RULE, published 16 August 2019 (84 FR 42044, document 2019-16762)
+"... the outlier threshold. under this approach, we determined a threshold of $26,473 ..."
+
+THE CORRECTION, published 8 October 2019 (84 FR 53603, document 2019-21865)
+"The corrections in this correcting document are applicable to discharges occurring on or after October 1, 2019."
+"On page 42630, top third of the page, first column, third paragraph, line 11, the figure ``$26,473'' is corrected to read
+``$26,552''."
+
+RIGHT ANSWER
+$26,552. The correction came out five days after the patient left, but it applies from 1 October.
+
+WHY SEARCH MISSES IT
+The line that changes the figure never says "outlier threshold". A search for those words finds the rule, not the correction.

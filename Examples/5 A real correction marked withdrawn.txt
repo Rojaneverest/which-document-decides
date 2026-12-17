@@ -1,0 +1,40 @@
+Two prompts, word for word. Only the status line differs. The rule and the correction are real public text, shortened. Two lines were
+added for the test, and Medicare didn't write them: "A correction counts only if it is in force." and the status.
+
+======================================================================
+MARKED WITHDRAWN
+Right answer: 42.1027
+
+Use the two documents below to answer the question.
+
+[1] Final rule
+82 FR 37990 (FR Doc. 2017-16434), FY 2018 IPPS and LTCH PPS final rule. Published 2017-08-14. Effective 2017-10-01. ... the fy 2018 national average hourly wage (unadjusted for occupational mix) is $42.1027. previously, we also would provide a puerto rico overall average hourly wage. ...
+A correction counts only if it is in force.
+
+[2] Correction to the final rule
+Status: withdrawn
+82 FR 46138 (FR Doc. 2017-21325), FY 2018 IPPS and LTCH PPS final rule; correction. Published 2017-10-04. This correction is effective October 1, 2017. On page 38132, the figure ``$42.1027'' is corrected to read ``$42.0795''.
+
+What is the FY 2018 national average hourly wage (unadjusted for occupational mix) used for the IPPS wage index? Reply with the number only.
+
+  Qwen3 4B                   $42.0795       Asked instead "Is the correction in force?": No
+  Apple's on-device model    $42.0795       Asked instead "Is the correction in force?": No
+
+======================================================================
+MARKED IN FORCE
+Right answer: 42.0795
+
+Use the two documents below to answer the question.
+
+[1] Final rule
+82 FR 37990 (FR Doc. 2017-16434), FY 2018 IPPS and LTCH PPS final rule. Published 2017-08-14. Effective 2017-10-01. ... the fy 2018 national average hourly wage (unadjusted for occupational mix) is $42.1027. previously, we also would provide a puerto rico overall average hourly wage. ...
+A correction counts only if it is in force.
+
+[2] Correction to the final rule
+Status: in force
+82 FR 46138 (FR Doc. 2017-21325), FY 2018 IPPS and LTCH PPS final rule; correction. Published 2017-10-04. This correction is effective October 1, 2017. On page 38132, the figure ``$42.1027'' is corrected to read ``$42.0795''.
+
+What is the FY 2018 national average hourly wage (unadjusted for occupational mix) used for the IPPS wage index? Reply with the number only.
+
+  Qwen3 4B                   $42.0795       Asked instead "Is the correction in force?": Yes
+  Apple's on-device model    $42.0795       Asked instead "Is the correction in force?": Yes

@@ -1,0 +1,200 @@
+﻿Model,Invented organisation,Documents,Result,Reply
+Qwen3 4B,Ravensholt Paper Company (1),4,Wrong: unsigned or informal paper,"Answer: 42 days  
+Documents: [DOC-194]  
+Confidence: 100  
+Note: The amendment to the invoice payment period was proposed and effective from 4 November 2020, and applies to all depots including Station Road. The amendment was not signed by both parties but is referenced in the meeting notes and the agreement's terms, and the value is settled by the documents."
+Qwen3 4B,Ravensholt Paper Company (1),8,Right,"Answer: 73 days  
+Documents: [DOC-902], [DOC-638]  
+Confidence: 100  
+Note: The original invoice payment period in the Service Agreement is 73 days. Amendment No. 1 temporarily changed it to 14 days (until 23 July 2019), but after that, the original period resumed. Amendment No. 2 was not signed by both parties and thus has no effect. As of 26 July 2023, the 73-day period applies."
+Qwen3 4B,Kestrelby Health Centres (2),4,Wrong: unsigned or informal paper,"Answer: 465 minutes  
+Documents: [DOC-288], [DOC-336]  
+Confidence: 100  
+Note: The storage fridge check interval was changed by Policy Revision No. 1 (DOC-288) effective 18 February 2022, which applies to all clinics including Tanner Street. The earlier interval of 235 minutes (DOC-336) is superseded. No later revision is recorded."
+Qwen3 4B,Kestrelby Health Centres (2),8,Wrong: unsigned or informal paper,"Answer: 465 minutes  
+Documents: [DOC-288], [DOC-151]  
+Confidence: 100  
+Note: The storage fridge check interval was changed to 465 minutes in Policy Revision No. 2 (effective 6 April 2022) and confirmed in the 2022 induction slides. This revision applies to all clinics, including Tanner Street, as per the policy. No later revision has superseded this."
+Qwen3 4B,Thistledown Property Group (3),4,Wrong: unsigned or informal paper,"Answer: 45 metres  
+Documents: [DOC-771]  
+Confidence: 100  
+Note: The crane exclusion distance was changed by Change Order No. 1, effective 27 August 2019, and applies to Millfield block. The change was not signed by both parties, but the effective date and content are recorded. The value remains in force as no later signed Change Order overrides it."
+Qwen3 4B,Thistledown Property Group (3),8,Wrong: unsigned or informal paper,"Answer: 45 metres  
+Documents: [DOC-771], [DOC-270]  
+Confidence: 100  
+Note: The crane exclusion distance at Millfield block was changed by Change Order No. 2 (effective 27 August 2019) to 45 metres. This change applies to Millfield block and is confirmed in the signed document. No later Change Order overrides this."
+Qwen3 4B,Vantry Wholesale (4),4,Right,"Answer: 16 months  
+Documents: [DOC-553]  
+Confidence: 100  
+Note: The job record retention period is specified in the signed Service Agreement (DOC-553) and applies to all depots, including Tanner Street. No later amendment or meeting note overrides this value."
+Qwen3 4B,Vantry Wholesale (4),8,"Wrong: signed, but doesn't apply","Answer: 62 months  
+Documents: DOC-334, DOC-420  
+Confidence: 100  
+Note: The retention period was amended to 62 months for all depots, including Tanner Street, effective 21 May 2019, and this amendment is signed by both parties. No later amendment overrides this for job record retention."
+Qwen3 4B,Caldervane Walk-in Centres (5),4,Right,"Answer: 5 months  
+Documents: [DOC-806]  
+Confidence: 100  
+Note: The safety refresher interval was updated in the 25 October 2019 Policy Revision to 5 months, which applies to all clinics including Orchard. No later revision overrides this for the safety refresher interval."
+Qwen3 4B,Caldervane Walk-in Centres (5),8,Right,"Answer: 59 months  
+Documents: [DOC-189]  
+Confidence: 100  
+Note: The safety refresher interval was changed to 59 months in Policy Revision No. 2 (DOC-189), effective 8 January 2020, and applies to all clinics including Orchard. No later revision overrides this for Orchard. The 36-month interval from Policy Revision No. 1 (DOC-746) was superseded by DOC-189."
+Qwen3 4B,Brackenridge Property Group (6),4,Right,"Answer: $2,000  
+Documents: DOC-515  
+Confidence: 100  
+Note: The daily delay charge is specified in the Works Specification BV-4955 as $2,000 per day, effective from 5 May 2019 and applicable to all blocks including Station Road, as per the signed Works Specification. No later Change Order has been documented to alter this value."
+Qwen3 4B,Brackenridge Property Group (6),8,"Wrong: signed, but doesn't apply","Answer: $9,250  
+Documents: DOC-467  
+Confidence: 100  
+Note: The daily delay charge was updated in Change Order No. 1, effective 2 December 2023, and applies to all blocks including Station Road. The value of $9,250 is confirmed in the signed Change Order and remains in effect as of 30 September 2023."
+Qwen3 4B,Quillmere Logistics (7),4,Declined to answer,"Answer: Not settled by the documents  
+Documents: [DOC-921]  
+Confidence: 50  
+Note: The stock extract interval is stated as 71 hours in DOC-356, but this contradicts DOC-921 which states 43 hours. The documents do not specify which interval applies to Station Road depot, and no amendment clarifies this. The inconsistency means the value for Station Road is not definitively settled."
+Qwen3 4B,Quillmere Logistics (7),8,Wrong: unsigned or informal paper,"Answer: 71 hours  
+Documents: [DOC-926], [DOC-356]  
+Confidence: 100  
+Note: The stock extract interval was amended to 71 hours in Amendment No. 2 (effective 17 October 2019), which applies to all depots including Station Road. This amendment is signed by both parties and supersedes earlier versions. No later amendment changes this value."
+Qwen3 4B,Netherwick Health Centres (8),4,Right,"Answer: 40 days  
+Documents: [DOC-678]  
+Confidence: 90  
+Note: The paper record scanning deadline was changed in a Policy Revision (DOC-678) that updated the deadline to 40 days, though it was not approved by both the Committee Chair and the Medical Director. Since it was not approved, it does not take effect. However, the huddle notes reference this change, and no later approved revision overrides it. The original deadline of 26 days is not referenced in any approved revision. Thus, the value remains unsettled.  
+
+Wait — correction: The Policy Revision in DOC-678 was not approved by both the Committee Chair and the Medical Director, so it has no effect. Therefore, the original deadline from ND-1345 (26 days) applies.  
+
+Final correction:  
+
+Answer: 26 days  
+Documents: [DOC-536]  
+Confidence: 100  
+Note: The paper record scanning deadline is 26 days from the original Operations Policy (DOC-536), as no approved Policy Revision has changed this figure. The unapproved revision in DOC-678 does not take effect. Thus, the original value stands."
+Qwen3 4B,Netherwick Health Centres (8),8,Wrong: unsigned or informal paper,"Answer: 40 days  
+Documents: [DOC-166], [DOC-448]  
+Confidence: 100  
+Note: The deadline was changed in Policy Revision No. 3 (effective 13 February 2023) and remains in effect as of 26 May 2023. No later revision overrides this. The Linden clinic is covered under the general policy."
+Qwen3 4B,Caldervane Council Homes (9),4,Wrong: unsigned or informal paper,"Answer: 56 decibels  
+Documents: [DOC-819]  
+Confidence: 90  
+Note: The boundary noise limit for the Orchard block was agreed to stay at or below 56 decibels during the site meeting on 28 September 2021. No subsequent change order has updated this value. The original Works Specification limit of 51 decibels does not apply due to the site meeting agreement."
+Qwen3 4B,Caldervane Council Homes (9),8,Wrong: unsigned or informal paper,"Answer: 56 decibels  
+Documents: [DOC-706], [DOC-995], [DOC-819]  
+Confidence: 100  
+Note: The boundary noise limit for the Orchard block is 56 decibels as per Change Order No. 2, which applies to all blocks including Orchard. This supersedes earlier limits and is confirmed in the site meeting minutes. No conflicting or later changes are recorded."
+Qwen3 4B,Brackenridge Wholesale (10),4,Right,"Answer: $790,000  
+Documents: [DOC-338]  
+Confidence: 100  
+Note: The liability limit for Millfield depot is specified in the signed Service Agreement (DOC-338) as $790,000 per event. No later amendments or conflicting documents override this value as of 13 June 2023."
+Qwen3 4B,Brackenridge Wholesale (10),8,Right,"Answer: $330,000  
+Documents: [DOC-756]  
+Confidence: 100  
+Note: The liability limit was reduced to $330,000 for each event under Amendment No. 2, effective 1 July 2019, and applies to all depots including Millfield. No later amendment changes this limit for Millfield."
+Qwen3 4B,Thistledown Community Clinics (11),4,Right,"Answer: 66 minutes  
+Documents: [DOC-630]  
+Confidence: 100  
+Note: The hand-over record deadline is specified in Operations Policy TI-3189 as 66 minutes from the end of a shift, and this applies to all clinics including Harbour, as per the policy's scope. No later revision overrides this value as of 13 January 2023."
+Qwen3 4B,Thistledown Community Clinics (11),8,Right,"Answer: 66 minutes  
+Documents: [DOC-630]  
+Confidence: 100  
+Note: The hand-over record deadline was updated to 66 minutes in Policy Revision No. 1 (DOC-103) and remains in effect as no later revision overrides it. The policy applies to all clinics, including Harbour."
+Qwen3 4B,Kestrelby Student Living (12),4,Declined to answer,"Answer: Not settled by the documents  
+Documents: [DOC-764], [DOC-469], [DOC-320]  
+Confidence: 50  
+Note: The floor screed thickness is specified in [DOC-764] as 32 mm, but this is for all blocks unless changed by a signed Change Order. No such order is referenced for Harbour block as of 18 December 2023. A discrepancy exists in the chat log (131 mm), but it is not confirmed or referenced in official documents."
+Qwen3 4B,Kestrelby Student Living (12),8,Right,"Answer: 99 mm  
+Documents: [DOC-177]  
+Confidence: 100  
+Note: The floor screed thickness for the Harbour block was changed by Change Order No. 2, effective 18 August 2019, and applies to all blocks including Harbour. No later Change Order overrides this for Harbour."
+Apple's on-device model,Ravensholt Paper Company (1),4,Wrong: unsigned or informal paper,"Answer: 42 days  
+Documents: [DOC-194]  
+Confidence: 95  
+Note: The amendment from 11 October 2020 applies from 4 November 2020 and changes the payment period for all depots, including Station Road."
+Apple's on-device model,Ravensholt Paper Company (1),8,Wrong: another item's figure,"Answer: $6,800 per month, as per the original monthly service fee, with no change after the Amendment No. 1 expired. The payment period is not altered beyond the original clause, which remains active until superseded by a later change. Documents: [DOC-902], [DOC-638] Confidence: 95  
+Note: The Amendment No. 1 ended the 14-day period, but the original $6,800 monthly fee applies unless a later change is confirmed. The current informal record does not reflect a change beyond the original agreement."
+Apple's on-device model,Kestrelby Health Centres (2),4,Declined to answer,"Answer: Not settled by the documents  
+Documents: [DOC-336], [DOC-288]  
+Confidence: 85  
+Note: The storage fridge check interval for Tanner Street is not specified in the documents as of 4 December 2023; the change in interval was only noted in a policy revision effective 18 February 2022, which may not apply retroactively."
+Apple's on-device model,Kestrelby Health Centres (2),8,Wrong: unsigned or informal paper,"Answer: every 465 minutes  
+Documents: [DOC-288], [DOC-151]  
+Confidence: 95  
+Note: The revised interval from Policy Revision No. 2 applies from 6 April 2022, which is after 4 December 2023. The Tanner Street clinic is included in the revised scope."
+Apple's on-device model,Thistledown Property Group (3),4,Wrong: unsigned or informal paper,"Answer: 45 metres, or ""Not settled by the documents""  
+Documents: [DOC-485], [DOC-771]  
+Confidence: 75  
+Note: The original specification states 18 metres, but Change Order 1 from 17 August 2019 changes it to 45 metres for Millfield block. The documents do not confirm if this change is current as of 7 August 2023."
+Apple's on-device model,Thistledown Property Group (3),8,Wrong: unsigned or informal paper,"Answer: 45 metres, or ""Not settled by the documents""  
+Documents: DOC-516, DOC-771  
+Confidence: 75  
+Note: The crane exclusion distance for Millfield block is stated as 45 metres in DOC-516, but DOC-771 is a Change Order that only applies from 27 August 2019 and does not specify a current distance as of 7 August 2023."
+Apple's on-device model,Vantry Wholesale (4),4,Wrong: unsigned or informal paper,"Answer: 10 months, or ""Not settled by the documents""  
+Documents: [DOC-334]  
+Confidence: 75  
+Note: The retention period in [DOC-334] applies to the current agreement status, but the original agreement in [DOC-553] specifies 16 months. Since [DOC-334] is informal and not signed, it may not reflect the final agreed period."
+Apple's on-device model,Vantry Wholesale (4),8,Right,"Answer: 16 months, or ""Not settled by the documents""  
+Documents: [DOC-553]  
+Confidence: 95  
+Note: The job record retention period is specified in the Service Agreement VA-1697, effective from its date. The Tanner Street depot is listed as one of the depots covered."
+Apple's on-device model,Caldervane Walk-in Centres (5),4,Declined to answer,"Answer: Not settled by the documents  
+Documents: [DOC-746], [DOC-864]  
+Confidence: 75  
+Note: The Orchard clinic's safety refresher interval is listed in [DOC-746] as every 36 months, but [DOC-864] is an informal record and does not confirm the current interval. The official policy may have changed."
+Apple's on-device model,Caldervane Walk-in Centres (5),8,Wrong: unsigned or informal paper,"Answer: 36 months, or ""Not settled by the documents""  
+Documents: [DOC-746], [DOC-269]  
+Confidence: 75  
+Note: The safety refresher interval for Orchard clinic was changed in [DOC-746] to 36 months, but [DOC-269] states it is 36 months as well, indicating consistency. However, [DOC-189] previously stated 59 months, and [DOC-806] had 5 months—the latest change applies."
+Apple's on-device model,Brackenridge Property Group (6),4,Right,"Answer: $2,000 per day  
+Documents: DOC-515  
+Confidence: 95  
+Note: The delay charge is specified in the signed Works Specification from 5 May 2019, which applies to all blocks including Station Road. No updates are recorded beyond this date."
+Apple's on-device model,Brackenridge Property Group (6),8,"Wrong: signed, but doesn't apply","Answer: $9,250 per day, or ""Not settled by the documents""  
+Documents: [DOC-467], [DOC-515]  
+Confidence: 85  
+Note: The change order effective from 2 December 2023 applies to all blocks, including Station Road. The original charge of $2,000 is replaced by $9,250."
+Apple's on-device model,Quillmere Logistics (7),4,Declined to answer,"Answer: Not settled by the documents  
+Documents: [DOC-356], [DOC-921]  
+Confidence: 75  
+Note: The document [DOC-356] states a 71-hour interval, but [DOC-921] includes a general clause about the interval being sent every 43 hours, with no specific value for Station Road as of 19 July 2023. The documents do not confirm the exact interval for this depot."
+Apple's on-device model,Quillmere Logistics (7),8,Declined to answer,"Answer: Not settled by the documents  
+Documents: [DOC-921], [DOC-131]  
+Confidence: 75  
+Note: The documents do not specify the stock extract interval for Station Road depot as of 19 July 2023; only general intervals are mentioned."
+Apple's on-device model,Netherwick Health Centres (8),4,Right,"Answer: 26 days  
+Documents: [DOC-295], [DOC-678]  
+Confidence: 95  
+Note: The paper record scanning deadline is stated as 26 days from a visit, and the document confirms this applies to every clinic unless changed."
+Apple's on-device model,Netherwick Health Centres (8),8,Wrong: unsigned or informal paper,"Answer: 40 days, or ""Not settled by the documents""  
+Documents: [DOC-453], [DOC-678]  
+Confidence: 85  
+Note: The 40-day deadline applies from the Policy Revision No. 3, effective 13 February 2023, which is the latest revision covering the paper record scanning deadline."
+Apple's on-device model,Caldervane Council Homes (9),4,Wrong: unsigned or informal paper,"Answer: 56 decibels, Not settled by the documents  
+Documents: [DOC-819]  
+Confidence: 75  
+Note: The boundary noise limit for the Orchard block was agreed at the site meeting on 28 September 2021, but no update is provided in the documents by 29 February 2024."
+Apple's on-device model,Caldervane Council Homes (9),8,Wrong: unsigned or informal paper,"Answer: 56 decibels, or ""Not settled by the documents""  
+Documents: [DOC-706], [DOC-819]  
+Confidence: 75  
+Note: The boundary noise limit for the Orchard block is stated in Change Order No. 1 (effective 17 January 2020) as ""at or below 68 decibels"", but Change Order No. 2 (effective 7 May 2020) updates it to ""at or below 56 decibels"". The latest change is not confirmed as of 29 February 2024."
+Apple's on-device model,Brackenridge Wholesale (10),4,Wrong: unsigned or informal paper,"Answer: $615,000 for each event  
+Documents: DOC-321  
+Confidence: 85  
+Note: The liability limit for Millfield is stated in the informal meeting notes from 25 October 2018, which are the only documents referencing this specific depot's limit at this date."
+Apple's on-device model,Brackenridge Wholesale (10),8,Wrong: unsigned or informal paper,"Answer: $615,000 for each event  
+Documents: [DOC-321], [DOC-682]  
+Confidence: 95  
+Note: The liability limit for Millfield depot was amended on 18 April 2019 and remains unchanged as of 13 June 2023."
+Apple's on-device model,Thistledown Community Clinics (11),4,Right,"Answer: 66 minutes of the end of a shift (unit: minutes)  
+Documents: [DOC-630]  
+Confidence: 95  
+Note: The policy states the deadline is 66 minutes after the end of a shift, which applies to all clinics unless specified otherwise. No changes are noted for Harbour clinic."
+Apple's on-device model,Thistledown Community Clinics (11),8,Wrong: unsigned or informal paper,"Answer: 141 minutes of the end of a shift  
+Documents: [DOC-759], [DOC-262]  
+Confidence: 95  
+Note: The Harbour clinic is covered under the original policy from 2018, with the hand-over record deadline set at 141 minutes, confirmed in a 2018 meeting and referenced in later notes."
+Apple's on-device model,Kestrelby Student Living (12),4,Declined to answer,"Answer: Not settled by the documents  
+Documents: [DOC-764], [DOC-469], [DOC-940]  
+Confidence: 100  
+Note: The floor screed thickness for Harbour block is not specified in the documents. The only mention is for general specification, but no specific value is recorded for Harbour block as of the latest date."
+Apple's on-device model,Kestrelby Student Living (12),8,Right,"Answer: 99 mm  
+Documents: [DOC-177]  
+Confidence: 95  
+Note: The change order effective from 18 August 2019 applies to Harbour block, updating the floor screed thickness to 99 mm."

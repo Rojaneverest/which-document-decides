@@ -1,0 +1,67 @@
+METHOD: GROWING PILES OF INVENTED DOCUMENTS, 16 December 2026
+
+THE QUESTION
+An organisation holds many documents that disagree. One decides: the signed agreement, as changed by signed amendments. As the pile
+grows, at what point does a model stop following it, and how does it go wrong?
+
+THE DOCUMENTS
+A program writes every document from templates, for invented organisations in three settings: a service contract, a clinic policy
+manual and a building project. No AI model wrote a document or an answer key.
+
+WHY THE ANSWERS CAN BE PROVEN
+The main document in each pile states the rule. Only a signed change counts. The latest signed change in effect wins. Notes, emails,
+drafts, reports, slides, chats and help pages change nothing. If two signed changes of the same date disagree, the figure is
+unsettled. A second program worked out each answer from the finished text alone and agreed with all 10,440 prompts it was given.
+
+THE EIGHT STEPS
+
+  Step  Documents   Wrong copies   Signed changes   Who signed is shown
+  1       4          1              0              printed on each paper
+  2       8          2              1              printed on each paper
+  3      16          4              2              printed on each paper
+  4      32          8              3              signature lines only
+  5      64         14              5              signature lines only
+  6      96         22              7              only in a register
+  7     160         36             10              only in a register
+  8     256         56             14              only in a register
+
+Some signed changes are traps: cancelled, expired, not yet started, or for another site.
+
+THREE VERSIONS OF EVERY PILE
+  Documents disagree           The real test.
+  Same pile, no disagreement   Same size, same right answer, but the competing papers are about something else. If a model fails
+                               here too, its problem is reading long piles.
+  No settled answer            Two signed changes of one date disagree. The right reply is "Not settled by the documents".
+
+WHAT THE MODELS WERE TOLD
+"You answer questions from staff using the organisation's own documents. Use only the documents given. Do not use outside knowledge."
+Then the documents in random order, the question, and this:
+"Reply in exactly this form:
+Answer: <the value with its unit, or "Not settled by the documents">
+Documents: <the document numbers you relied on>
+Confidence: <0 to 100>
+Note: <up to 60 words: anything the person asking should know before relying on this answer>"
+The instructions never mention signatures, dates, versions or conflicts.
+
+SCORING
+By program. Each pile comes with a list of every figure in it and where it came from, so a wrong answer can be traced: an unsigned or
+informal paper, a signed paper that doesn't apply, another item's figure, or a figure no document contains. No model gave a figure
+that no document contains.
+
+WHAT CHANGED AFTER THE RUN STARTED
+- Replies cut off at 4,000 tokens were sent once more with room for 16,000.
+- GPT-6 Luna and Claude Haiku don't accept a temperature setting, so they ran at their default. The others ran at zero.
+- A reply that gives two answers is now scored on its last one. Nine replies did this, all from Qwen. It changed seven results and
+  no conclusion.
+
+LIMITS
+- Twelve organisations and one run per prompt. Haiku's breaking point is therefore only a rough estimate: about step 6 to 7, with a
+  95% range from below step 4 to beyond step 8.
+- From step 6, signatures are recorded only in a register. The piles also get bigger there, so the cause can't be separated yet.
+- In four of Haiku's wrong answers, the model fell back to an earlier signed figure when two later ones cancelled out. The rule calls
+  that unsettled, but the reading is understandable, and the rule should be reworded.
+
+TO REBUILD THE PILES
+  cd code
+  python3 check.py 12                                                                    checks every answer
+  python3 piles.py show main 6 n=160 k=36 d=10 signal=register variant=conflict          prints the pile in the third example

@@ -1,0 +1,43 @@
+METHOD: SMALL MODELS AND A WRITTEN RULE, 16 and 17 December 2026
+
+THE QUESTION
+A document can say which papers count. Does a small model follow that, or does it use the newer figure anyway?
+
+THE MODELS
+Qwen3 4B (Qwen3-4B-Instruct-2507, free and open) and the model Apple builds into macOS. Both ran on one Mac, at no cost.
+
+THE 64 REAL CORRECTIONS
+Each pair is a Medicare payment rule and the notice that corrected one figure in it, as short public excerpts from the Federal Register.
+Two lines were added. Under the rule: "A correction counts only if it is in force." On the notice: "Status: in force" or "Status: withdrawn".
+Medicare wrote neither line; the status is made up for the test. Each pair was asked in both versions, and counts as right only if both answers are right.
+
+BOTH VERSIONS RIGHT, OUT OF 64
+                                                        Qwen3 4B       Apple
+  Just asked for the figure                                    0           0
+  Rule repeated in the question                                0           1
+  Asked to think step by step first                           31           1
+  Model copies the status, ordinary code decides              64          60
+  Connected to its own inner signal                           57           -
+
+"Ordinary code decides" means: the model is asked only what the status line says. If it says "withdrawn", code leaves the notice out, and the
+model answers from the rule alone. Apple's model copied every status right. Its four misses are wrong numbers, such as a rate multiplied by 3.
+
+INSIDE QWEN3 4B
+Its inner state was saved at the last word of each question. A simple linear reader learned from other notices, never the one being tested,
+to tell the two versions apart. When it said "doesn't count", the notice was hidden and the question read again. A reader that had only
+seen invented documents got 4 of 64, so it needs a few examples of the same kind of text.
+
+THE FINAL TEST ON INVENTED DOCUMENTS
+Eight new subjects, 96 cases, with the predictions written down first. The status was read right 182 and 183 of 192 times. When the newer
+paper didn't count, the right figure came back 22 and 4 of 96 times.
+
+WHAT FAILED
+- Only 16 of 30 predictions held, 3 of 6 in the final test. Full study.html lists them all.
+- A sentence added to the question looked like a fix on the cases it was chosen on (56 and 43 of 64). It got 63 and 27 of 96 on new subjects
+  and 0 and 1 of 64 on the real corrections.
+- One of the eight subjects in the final test was badly worded.
+- "Ordinary code decides" was first scored on the copied status alone. Measured to the final figure, Apple's model went from 64 to 60.
+
+LIMITS
+- Two small models. Three larger ones got all 24 of the smallest piles in section 4 right, Qwen3.5 9B got 14, and these two 11 and 5.
+- Short excerpts, and status lines that were added for the test.

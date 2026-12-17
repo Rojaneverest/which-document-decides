@@ -1,0 +1,36 @@
+WHAT THE AUDIT FOUND, 15 December 2026
+
+I asked for an independent, critical audit of the project. Claude, an AI assistant, did it in a fresh session. No AI model was run
+for it: the checks are scripts, and the answer keys were compared with the official notices.
+
+1. A simpler search did just as well.
+   It limits the rules by date, attaches every correction to the figure it changes, and ignores the correction's own dates.
+   It put the corrected figure in front of the model for 137 of 140 questions. So did mine. The date logic added nothing on these
+   questions, because every right answer was the corrected figure.
+
+2. The search index was built from the answer list.
+   The links between corrections and rules came from the same table the questions were written from. Rebuilt from the full
+   documents, the search found both the rule and its correction for 107 of 136 questions, down from 130.
+
+3. Two of 138 answer keys were wrong.
+   They gave a maximum payment of $2,800. The official figure is $2,400: the correction on record was about a different product.
+   All three models had given $2,800 and been marked right. The keys are fixed.
+
+4. Half of the corrections change a figure by 0.03% or less.
+   They are real, but a weak example of why this matters.
+
+5. What held up: the scores could be reproduced exactly from the saved replies, and the failure of ordinary search was still there
+   when the full documents were searched.
+
+WHAT HAPPENED NEXT
+Strong models were given the full documents and a plain text search, with no hint that corrections exist. Claude Opus 5.5 found all
+ten corrections and Claude Sonnet 5.5 found nine. I dropped the search.
+
+THE INVALID RUNS
+The first 20 runs of that test are marked invalid in the table beside this file. The original rules contained hidden characters, so
+the search tool skipped them without saying so and showed only the corrections. That made the test too easy. It came to light when
+a model said a file was missing that was in fact there. The files were cleaned and all 20 runs were repeated.
+
+SONNET'S MISS
+On the question it missed, Sonnet gave the old figure with high confidence. Repeated twice, it was right once and wrong once. The
+second wrong answer said it had found no later document changing the figure, although that document was in its own file listing.

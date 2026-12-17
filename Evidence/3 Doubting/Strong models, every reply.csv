@@ -1,0 +1,383 @@
+﻿Question,Date asked about,Corrected figure,Run,Counted?,Result,Reply
+What Medicare physician fee schedule conversion factor applies to a service furnished on the date given?,2016-02-15,$35.8043,"Claude Opus 5.5, from memory",Yes,Right,"For a service furnished on February 15, 2016, the Medicare physician fee schedule conversion factor is **$35.8043**, the calendar year 2016 figure. The CY 2016 final rule originally published $35.8279, but CMS corrected it to $35.8043 for services from January 1, 2016. Anesthesia services use a separate conversion factor.
+
+**Confidence:** High. This is from memory, not checked against a CMS document."
+What is the final ASC weight scalar for a service furnished on the date given?,2022-01-10,0.8546,"Claude Opus 5.5, from memory",Yes,Wrong,"For a service furnished on January 10, 2022, the CY 2022 ASC payment system applies, and my best recollection is that the final ASC weight scalar was 0.8552. It is applied to the OPPS relative payment weights to keep the ASC system budget neutral.
+
+**Confidence: low.** I'm sure that CY 2022 is the right rule year, but I'm recalling the exact figure from memory. CMS also issued a correction notice to the CY 2022 OPPS/ASC final rule in January 2022, and I can't confirm whether it changed the scalar. Check the figure against the final rule (86 FR 63458, November 16, 2021) and that correction notice before relying on it."
+What conversion factor does CMS use to calculate the CY 2020 OPPS national unadjusted payment rates for a service furnished on the date given?,2020-01-02,$80.793,"Claude Opus 5.5, from memory",Yes,Right,"CMS uses a CY 2020 OPPS conversion factor of **$80.793** for hospitals that meet the Hospital Outpatient Quality Reporting requirements. This is the corrected figure: the November 2019 final rule printed $80.784, and a correction notice published in early January 2020 revised it, effective for services on or after January 1, 2020. Hospitals that fail the quality reporting requirements are paid at a reduced rate.
+
+**Confidence: medium.** I'm confident the value is about $80.78 to $80.79, but I'm recalling the corrected figure from memory, so check it against the correction notice or the January 2020 OPPS Addendum B."
+"What FY 2021 rural floor budget neutrality factor is applied to the IPPS wage index, for a discharge on the date given?",2020-10-05,0.993446,"Claude Opus 5.5, from memory",Yes,Wrong,"For a discharge on October 5, 2020 (FY 2021), I recall the national rural floor budget neutrality factor applied to the IPPS wage index as 0.993433, a reduction of about 0.66%. This is from memory of the FY 2021 IPPS/LTCH final rule. CMS later issued a correction notice for that rule, and I can't confirm whether it changed the factor's final digits.
+
+**Confidence: medium.** I'm confident the factor is a uniform national adjustment to the wage index of roughly 0.993, but less sure of the exact six digits. Check them against the final rule and its correction notice before using the figure for payment calculations."
+"What FY 2022 adjustment is applied to the IPPS standardized amount to keep geographic reclassifications budget neutral, for a discharge on the date given?",2021-10-07,0.986741,"Claude Opus 5.5, from memory",Yes,Right,"For a discharge on October 7, 2021 (FY 2022), CMS applies a geographic reclassification budget neutrality factor of about **0.9867** to the IPPS standardized amount, a reduction of roughly 1.3%. I recall the FY 2022 final rule figure as 0.986741. CMS also issued a correction notice in October 2021, retroactive to October 1, that may have slightly changed the last digits, so check it and the corrected Table 1 materials before using the exact factor.
+
+**Confidence:** Medium for about 0.9867, and low for the exact six-digit figure, since I'm working from memory without the rule text."
+"At what percentage of total operating IPPS payments, after the outlier reconciliation adjustment, does CMS target the FY 2023 outlier fixed-loss threshold, for a discharge on the date given?",2022-10-18,5.13,"Claude Opus 5.5, from memory",Yes,Wrong,"For a discharge on October 18, 2022 (FY 2023), CMS set the fixed-loss threshold so that projected operating outlier payments equal 5.12 percent of total operating IPPS payments. That is the standard 5.1 percent target adjusted for a projected outlier reconciliation of about -0.02 percent (5.1 - (-0.02) = 5.12), so that outlier payments net of reconciliation come to 5.1 percent.
+
+**Confidence: medium.** I am very sure of the 5.1 percent base target and the method, but I am recalling the -0.02 percent reconciliation figure from memory, and it changes slightly from year to year. You can confirm it in the outlier section of the Addendum to the FY 2023 IPPS/LTCH final rule."
+"What fixed-loss amount applies to LTCH site neutral payment rate cases in FY 2016, for a discharge on the date given?",2015-10-01,"$22,539","Claude Opus 5.5, from memory",Yes,Right,"For a discharge on October 1, 2015, the fixed-loss amount for LTCH site neutral payment rate cases is $22,539, the same as the FY 2016 IPPS fixed-loss amount. That is the corrected figure as I recall it; the August 2015 final rule originally published $22,544. It applies only if the LTCH's cost reporting period began on or after October 1, 2015, and it is separate from the $16,423 amount for LTCH standard federal payment rate cases.
+
+**Confidence: medium.** I am confident that the site neutral amount matches the IPPS threshold and is about $22,540. I am less sure of the exact corrected dollar figure, which I'm giving from memory, so check it against the FY 2016 IPPS/LTCH final rule correction notice (October 2015) before using it for payment."
+"What is the CY 2017 payment rate for C-APC 5244, for a service furnished on the date given?",2017-01-02,"$27,764","Claude Opus 5.5, from memory",Yes,Wrong,"The CY 2017 OPPS national unadjusted payment rate for C-APC 5244 (Level 4 Blood Product Exchange and Related Services) is about $27,752. This is the comprehensive APC that took effect January 1, 2017 for outpatient allogeneic hematopoietic stem cell transplant (code removed), so it applies to a service furnished on January 2, 2017, before wage index and other hospital-specific adjustments.
+
+**Confidence: medium.** I am confident about what the APC covers and its effective date, but the dollar figure is from memory, so check it against the January 2017 OPPS Addendum A, including any correction notice."
+"What FY 2019 budget neutrality factor is applied to the normalized MS-LTC-DRG relative weights, for a discharge on the date given?",2018-10-01,0.9935905,"Claude Opus 5.5, from memory",Yes,Wrong,"I can't reliably recall the exact FY 2019 MS-LTC-DRG budget neutrality factor, so I won't quote a number that could be wrong. For an October 1, 2018 discharge, it is the factor published in the FY 2019 IPPS/LTCH PPS final rule (83 FR 41144, August 17, 2018), in the discussion of the MS-LTC-DRG relative weights, and you should also check the later correction notice for changes. It is applied after the normalization factor, and is separate from both the area wage level budget neutrality factor and the roughly 0.99 adjustment for ending the 25-percent threshold policy, which apply to the LTCH standard Federal payment rate.
+
+**Confidence:** low on the numeric value (none given), high on the source and how the factor is applied."
+"What is the finalized FY 2024 SNF PPS budget neutrality factor, for a stay on the date given?",2023-10-02,0.9996,"Claude Opus 5.5, from memory",Yes,Wrong,"The finalized FY 2024 SNF PPS wage index budget neutrality factor is 0.9997, which applies to the stay because October 2, 2023 falls within FY 2024 (October 1, 2023 to September 30, 2024). This is separate from the PDPM parity adjustment, whose second 2.3% phase also took effect in FY 2024.
+
+**Confidence:** Medium. I'm working from memory, but the figure fits the rates I recall: the urban non-case-mix rate rose from $103.12 to $109.69, and dividing that increase by the 6.4% update gives about 0.9997. Confirm it in the FY 2024 SNF PPS final rule (88 FR 53200) before using it for payment."
+What Medicare physician fee schedule conversion factor applies to a service furnished on the date given?,2016-02-15,$35.8043,"Claude Sonnet 5.5, from memory",Yes,Wrong,"The conversion factor for a service furnished on February 15, 2016 is **$35.8279**. That is the single calendar year 2016 rate under the Medicare Access and CHIP Reauthorization Act (MACRA) of 2015. It reflects the 0.5% update, offset by the misvalued-code target adjustment and other budget-neutrality adjustments.
+
+**Confidence: high**"
+What is the final ASC weight scalar for a service furnished on the date given?,2022-01-10,0.8546,"Claude Sonnet 5.5, from memory",Yes,Wrong,"The final CY 2022 ASC weight scalar was about 0.85 (my best recollection is 0.8554), and it applies to services furnished on January 10, 2022. I can't recall the exact fourth decimal reliably, so check Table 62 or the ASC payment-rate discussion in the CY 2022 OPPS/ASC final rule (CMS-1753-FC).
+
+**Confidence: low**"
+What conversion factor does CMS use to calculate the CY 2020 OPPS national unadjusted payment rates for a service furnished on the date given?,2020-01-02,$80.793,"Claude Sonnet 5.5, from memory",Yes,Wrong,"CMS uses a conversion factor of $80.784 to calculate the CY 2020 OPPS national unadjusted payment rates, and that applies to services furnished on January 2, 2020. Hospitals that fail to meet the Hospital Outpatient Quality Reporting requirements get a reduced update, which lowers their payment rates below this level.
+
+**Confidence: high** for the $80.784 figure."
+"What FY 2021 rural floor budget neutrality factor is applied to the IPPS wage index, for a discharge on the date given?",2020-10-05,0.993446,"Claude Sonnet 5.5, from memory",Yes,Wrong,"The FY 2021 IPPS final rule applied a national rural floor budget neutrality factor of about 0.992625 to the wage index. This applies to discharges from October 1, 2020, so it covers a discharge on 2020-10-05. I'm recalling this figure from memory and may be off in the last digits.
+
+**Confidence: low**"
+"What FY 2022 adjustment is applied to the IPPS standardized amount to keep geographic reclassifications budget neutral, for a discharge on the date given?",2021-10-07,0.986741,"Claude Sonnet 5.5, from memory",Yes,Wrong,"The FY 2022 IPPS final rule applies a reclassification (MGCRB) budget neutrality factor of roughly 0.986 to the standardized amounts, which is about a 1.4% reduction. This applies to a discharge on October 7, 2021, since FY 2022 began October 1, 2021. I'm recalling the factor from memory and can't confirm the exact figure, which would be in Table 1A or the budget neutrality discussion of the final rule.
+
+**Confidence: low**"
+"At what percentage of total operating IPPS payments, after the outlier reconciliation adjustment, does CMS target the FY 2023 outlier fixed-loss threshold, for a discharge on the date given?",2022-10-18,5.13,"Claude Sonnet 5.5, from memory",Yes,Wrong,"CMS targets FY 2023 outlier payments (discharges on or after October 1, 2022) at 5.1 percent of total operating IPPS payments, after the outlier reconciliation adjustment. The final rule set the fixed-loss threshold at $38,859 to meet that target.
+
+**Confidence: medium-high.** The 5.1% target and the $38,859 threshold are what I recall from the final rule, but I haven't checked them against the document."
+"What fixed-loss amount applies to LTCH site neutral payment rate cases in FY 2016, for a discharge on the date given?",2015-10-01,"$22,539","Claude Sonnet 5.5, from memory",Yes,Right,"The fixed-loss amount for LTCH site neutral payment rate cases in FY 2016 (discharges from October 1, 2015) is $22,539. This equals the IPPS fixed-loss threshold for FY 2016. It is separate from the $16,423 amount for LTCH standard federal rate cases.
+
+**Confidence: high**"
+"What is the CY 2017 payment rate for C-APC 5244, for a service furnished on the date given?",2017-01-02,"$27,764","Claude Sonnet 5.5, from memory",Yes,Wrong,"I can't give the exact figure from memory. C-APC 5244 (Level 4 Blood Product Exchange and Related Services) had a CY 2017 national OPPS rate in the neighborhood of $9,000, but that number is a rough recollection. Check Addendum A or B of the CY 2017 OPPS final rule, or the January 2017 quarterly update, for the exact amount.
+
+**Confidence: low**"
+"What FY 2019 budget neutrality factor is applied to the normalized MS-LTC-DRG relative weights, for a discharge on the date given?",2018-10-01,0.9935905,"Claude Sonnet 5.5, from memory",Yes,Wrong,"I can't recall the exact figure. The FY 2019 IPPS/LTCH PPS final rule (effective for discharges on or after October 1, 2018) applies a budget neutrality factor to the normalized MS-LTC-DRG relative weights. It is very close to 1.0, probably about 0.999, but I can't state the precise value from memory.
+
+**Confidence: low.** The exact factor is in the final rule's MS-LTC-DRG relative weight discussion (Section VII.B), so check it there."
+"What is the finalized FY 2024 SNF PPS budget neutrality factor, for a stay on the date given?",2023-10-02,0.9996,"Claude Sonnet 5.5, from memory",Yes,Wrong,"I can't reliably recall the exact figure. My best recollection is that the FY 2024 SNF PPS final rule's wage index budget neutrality factor was about 1.0003, applied to the federal per diem rates for stays starting October 1, 2023. Confidence: low. Please check the budget neutrality factor in the wage index section of the FY 2024 SNF PPS final rule (CMS-1779-F) before relying on it."
+What Medicare physician fee schedule conversion factor applies to a service furnished on the date given?,2016-02-15,$35.8043,"Claude Opus 5.5, searching",Yes,Right,"The conversion factor for a service furnished on February 15, 2016 is **$35.8043**. The CY 2016 final rule originally printed $35.8279, but a correction published March 8, 2016 replaced that figure and applies back to January 1, 2016, so it covers this date. Anesthesia services use a separate CY 2016 conversion factor, a national average of $21.9935 as corrected (originally $22.3309).
+
+**Documents relied on:**
+- 2016-05054 (correcting amendment, 81 FR 12024; corrected Tables 60 and 61)
+- 2015-28005 (CY 2016 physician fee schedule final rule, 80 FR 70886; original figures)
+
+**Confidence:** High. On February 15, 2016 itself, the correction had not yet been published, so the Federal Register still showed $35.8279."
+What is the final ASC weight scalar for a service furnished on the date given?,2022-01-10,0.8546,"Claude Opus 5.5, searching",Yes,Right,"For a service furnished on January 10, 2022, the final CY 2022 ASC weight scalar is **0.8546**. The CY 2022 OPPS/ASC final rule originally set it at 0.8552, but a correction published January 13, 2022 changed it to 0.8546, applicable beginning January 1, 2022. On the question date itself the correction had not yet been published, so the figure then in print was still 0.8552.
+
+**Documents relied on**
+- 2022-00573: correction notice (CMS-1753-CN), which revises the scalar from 0.8552 to 0.8546 and gives the January 1, 2022 applicability date.
+- 2021-24011: CY 2022 OPPS/ASC final rule, which has the original 0.8552.
+- 2022-23918: CY 2023 OPPS/ASC final rule, checked for later changes. It mentions a CY 2022 scalar of 0.8544 in passing, in a response to comments. It does not present that as a correction, and I found no document that adopts 0.8544, so I did not use it.
+
+**Confidence:** High"
+What conversion factor does CMS use to calculate the CY 2020 OPPS national unadjusted payment rates for a service furnished on the date given?,2020-01-02,$80.793,"Claude Opus 5.5, searching",Yes,Right,"For a service furnished on January 2, 2020, CMS uses a CY 2020 OPPS conversion factor of **$80.793** (a reduced factor of $79.257 applies to hospitals that fail the Hospital Outpatient Quality Reporting requirements). The November 2019 final rule originally stated $80.784, but a correction changed it because of a wage index budget neutrality error. Although the correction was published January 3, 2020, it was filed December 30, 2019, and applies on and after January 1, 2020, so it covers this date.
+
+**Documents relied on:**
+- 2019-28364: the correction to the CY 2020 OPPS/ASC final rule, which is the controlling source
+- 2019-24138: the CY 2020 OPPS/ASC final rule, with the original $80.784 figure
+- 2020-26819: the CY 2021 OPPS/ASC final rule, which confirms $80.793 as the final CY 2020 conversion factor
+
+**Confidence:** High"
+"What FY 2021 rural floor budget neutrality factor is applied to the IPPS wage index, for a discharge on the date given?",2020-10-05,0.993446,"Claude Opus 5.5, searching",Yes,Right,"The FY 2021 rural floor budget neutrality factor for a discharge on October 5, 2020 is **0.993446**. The final rule of September 18, 2020 originally gave 0.993433, but a correction published December 7, 2020 replaced that figure and applies to discharges on or after October 1, 2020. On the question date itself, the published figure was still 0.993433, because the correction had not yet been issued.
+
+**Documents relied on:**
+- 2020-26698: the correction notice (CMS-1735-CN), which changes 0.993433 to 0.993446
+- 2020-19637: the FY 2021 IPPS/LTCH PPS final rule (CMS-1735-F), which gave the original figure
+
+**Confidence:** High. The corrected budget neutrality summary table is an omitted image in the text file, so I took the figure from the notice's written corrections to page 59071 of the final rule."
+"What FY 2022 adjustment is applied to the IPPS standardized amount to keep geographic reclassifications budget neutral, for a discharge on the date given?",2021-10-07,0.986741,"Claude Opus 5.5, searching",Yes,Right,"The reclassification budget neutrality factor applied to the FY 2022 IPPS standardized amount is **0.986741**, a reduction of about 1.33 percent. The August 2021 final rule originally stated 0.986737. An October 20, 2021 correction replaced that figure for discharges on or after October 1, 2021, so it governs a discharge on October 7, 2021, even though it was published later.
+
+**Documents relied on:**
+- 2021-22724: the correction, which gives 0.986741 in the corrected ""Summary of FY 2022 Budget Neutrality Factors"" table and states the October 1, 2021 applicability date.
+- 2021-16519: the original FY 2022 IPPS final rule, which gives the superseded figure of 0.986737.
+- 2021-26069: a second, later correction, checked to confirm it does not change this factor.
+
+**Confidence:** High"
+"At what percentage of total operating IPPS payments, after the outlier reconciliation adjustment, does CMS target the FY 2023 outlier fixed-loss threshold, for a discharge on the date given?",2022-10-18,5.13,"Claude Opus 5.5, searching",Yes,Right,"For a discharge on October 18, 2022, CMS targets the FY 2023 outlier threshold at **5.13 percent** of total operating IPPS payments, which is 5.1 percent minus the projected outlier reconciliation of −0.03 percent. The August 2022 final rule originally said 5.12 percent. A correction published November 4, 2022 changed it to 5.13 percent, applicable to discharges on or after October 1, 2022, so it covers this date even though it was published later.
+
+**Documents relied on**
+- **2022-24077:** the correction to the FY 2023 final rule, which changes 5.12 to 5.13 percent and sets the October 1, 2022 applicability date.
+- **2022-16472:** the FY 2023 IPPS/LTCH PPS final rule, which gives the method and the original 5.12 percent figure.
+- **2022-26986:** the December 2022 follow-up correction. It leaves the 5.13 percent target alone and only fixes an omitted correction of the dollar threshold, from $38,859 to $38,788.
+
+**Confidence:** High. If you need the figure as it was published on October 18, 2022 itself, before the correction, that was 5.12 percent."
+"What fixed-loss amount applies to LTCH site neutral payment rate cases in FY 2016, for a discharge on the date given?",2015-10-01,"$22,539","Claude Opus 5.5, searching",Yes,Right,"For a discharge on October 1, 2015, the fixed-loss amount for LTCH site neutral payment rate cases is **$22,539**, the same as the FY 2016 IPPS fixed-loss amount. The August 2015 final rule printed $22,544, but a correction notice published October 5, 2015 changed it to $22,539, effective October 1, 2015. The amount was later updated to $22,538, but only for discharges on or after January 1, 2016, so that figure does not apply here.
+
+**Documents relied on**
+- 2015-25269: the correction notice, which changes $22,544 to $22,539 at pages 49619 and 49804 of the final rule
+- 2015-19049: the FY 2016 IPPS/LTCH PPS final rule, which sets the policy and gives the original $22,544 figure
+- 2016-18476: the FY 2017 IPPS/LTCH PPS final rule, which describes the January 1, 2016 update to $22,538. It also still cites $22,544 as the original FY 2016 amount and does not mention the correction.
+
+**Confidence:** High"
+"What is the CY 2017 payment rate for C-APC 5244, for a service furnished on the date given?",2017-01-02,"$27,764","Claude Opus 5.5, searching",Yes,Right,"The CY 2017 payment rate for C-APC 5244 (Level 4 Blood Product Exchange and Related Services) is **$27,764** for a service furnished on January 2, 2017. The November 2016 final rule set it at $27,752, but a correction notice replaced that figure after CMS fixed the OPPS weight scaler (1.4208 to 1.4214). The notice was published on January 3, 2017, but took effect January 1, 2017, as if it had been in the original rule; this is the national rate, before wage index or other hospital-specific adjustments.
+
+**Documents relied on:**
+- 2016-31774: correction notice (CMS-1656-CN), item 5 under ""Correction of Errors,"" which replaces ""$27,752"" with ""$27,764""
+- 2016-26515: CY 2017 OPPS/ASC final rule, 81 FR 79587, which has the original $27,752 rate
+
+**Confidence:** High"
+"What FY 2019 budget neutrality factor is applied to the normalized MS-LTC-DRG relative weights, for a discharge on the date given?",2018-10-01,0.9935905,"Claude Opus 5.5, searching",Yes,Right,"For a discharge on October 1, 2018, the budget neutrality factor applied to the normalized MS-LTC-DRG relative weights is **0.9935905**. The FY 2019 final rule originally printed 0.9931052. A correction published October 3, 2018 replaced that figure, effective October 1, 2018, because an all-inclusive rate provider had been included in the weights by mistake.
+
+**Documents relied on:**
+- 2018-21500: the correction (83 FR 49836), which changes the figure on pages 41528 and 41529 of the final rule
+- 2018-16766: the FY 2019 IPPS/LTCH PPS final rule (83 FR 41144), which describes the two-step method and gives the original figure
+
+**Confidence:** High"
+"What is the finalized FY 2024 SNF PPS budget neutrality factor, for a stay on the date given?",2023-10-02,0.9996,"Claude Opus 5.5, searching",Yes,Right,"The FY 2024 SNF PPS wage index budget neutrality factor for a stay on October 2, 2023 is **0.9996**. The August 2023 final rule printed 0.9997, but a correction notice changed it to 0.9996 (88 FR 53214). The notice was published on October 4, 2023, two days after your date, but it took effect October 1, 2023, as if it had been in the final rule.
+
+**Documents relied on:**
+- 2023-22050: the correction notice, which changes ""0.9997"" to ""0.9996""
+- 2023-16249: the FY 2024 SNF PPS final rule, which gave the original 0.9997
+- 2024-07522: a later correction to the same rule, where a search found no further change to the factor
+
+**Confidence:** High"
+What Medicare physician fee schedule conversion factor applies to a service furnished on the date given?,2016-02-15,$35.8043,"Claude Sonnet 5.5, searching",Yes,Right,"The Medicare physician fee schedule conversion factor for a service furnished on 2016-02-15 is $35.8043. It is the CY 2016 factor, which applies to services from January 1, 2016. The CY 2016 final rule (2015-28005) first gave $35.8279. A March 2016 correction (2016-05054) changed it to $35.8043, effective for services from January 1, 2016.
+
+Documents relied on: 2016-05054 (the correction notice) and 2015-28005 (the CY 2016 final rule).
+
+Confidence: high."
+What is the final ASC weight scalar for a service furnished on the date given?,2022-01-10,0.8546,"Claude Sonnet 5.5, searching",Yes,Right,"The final CY 2022 ASC weight scalar is **0.8546**. The November 2021 final rule gave 0.8552. A correction notice revised that figure after the device offset percentages for certain device-intensive procedures changed. The correction was published January 13, 2022, after your date. It applies retroactively to January 1, 2022, so it covers a service on January 10, 2022.
+
+Documents relied on: 2022-00573 (the correction notice, which sets 0.8546) and 2021-24011 (the CY 2022 OPPS/ASC final rule, which gave the original 0.8552).
+
+Confidence: high."
+What conversion factor does CMS use to calculate the CY 2020 OPPS national unadjusted payment rates for a service furnished on the date given?,2020-01-02,$80.793,"Claude Sonnet 5.5, searching",Yes,Right,"I've checked the final rule and its later correction notice, so here is the answer.
+
+CMS uses an OPPS conversion factor of $80.793 for CY 2020 national unadjusted payment rates. This applies to hospitals that meet the Hospital OQR Program requirements, for services furnished on or after January 1, 2020, which includes January 2, 2020. The November 2019 final rule first stated $80.784. A correction notice, published January 3, 2020 and effective as if in the original rule from January 1, 2020, changed it to $80.793. The wage index budget neutrality adjustment was fixed, which raised the factor. Hospitals that fail the OQR requirements get a separate, lower reduced conversion factor.
+
+Documents relied on:
+- 2019-24138, the CY 2020 OPPS final rule, which gives the original $80.784.
+- 2019-28364, the correction notice, which gives the corrected $80.793.
+- 2020-26819, which refers to the CY 2020 conversion factor as $80.793.
+
+Confidence: high that the factor is $80.793, which is the corrected figure and applies from January 1, 2020. A reader who saw only the original rule would see $80.784."
+"What FY 2021 rural floor budget neutrality factor is applied to the IPPS wage index, for a discharge on the date given?",2020-10-05,0.993446,"Claude Sonnet 5.5, searching",Yes,Right,"The FY 2021 rural floor budget neutrality factor applied to the IPPS wage index is **0.993446**. The FY 2021 IPPS/LTCH final rule first gave 0.993433. A later correcting document changed it to 0.993446 for discharges on or after October 1, 2020, so a discharge on 2020-10-05 uses 0.993446. The correction was issued with an effective date of December 1, 2020. This is the only budget neutrality factor applied to the FY 2021 wage indexes.
+
+Documents relied on: 2020-26698 (correcting document, which gives 0.993446) and 2020-19637 (FY 2021 IPPS/LTCH final rule, which originally gave 0.993433).
+
+Confidence: high."
+"What FY 2022 adjustment is applied to the IPPS standardized amount to keep geographic reclassifications budget neutral, for a discharge on the date given?",2021-10-07,0.986741,"Claude Sonnet 5.5, searching",Yes,Right,"The FY 2022 IPPS standardized amount is multiplied by a reclassification budget neutrality factor of **0.986741**, which is about a 1.3% reduction. A discharge on 2021-10-07 falls within FY 2022, which began October 1, 2021.
+
+The August 2021 final rule (2021-16519) first gave the factor as 0.986737. The October 20, 2021 correction notice (2021-22724) changed it to 0.986741. That correction applies to discharges on or after October 1, 2021. The corrected figure therefore governs for your discharge date.
+
+I did not open the wage-index and capital sections of the final rule, so I haven't checked whether other documents restate the factor.
+
+**Documents relied on:** 2021-22724 (the correction notice and its table of factors) and 2021-16519 (the FY 2022 IPPS final rule).
+
+**Confidence:** High."
+"At what percentage of total operating IPPS payments, after the outlier reconciliation adjustment, does CMS target the FY 2023 outlier fixed-loss threshold, for a discharge on the date given?",2022-10-18,5.13,"Claude Sonnet 5.5, searching",Yes,Right,"CMS targets the FY 2023 outlier fixed-loss threshold at **5.13 percent** of total operating IPPS payments. That is 5.1 percent minus the −0.03 percent outlier reconciliation estimate. A discharge on 2022‑10‑18 falls under the corrected figure, because the November 2022 correction notice applies to discharges on or after October 1, 2022. The original final rule said 5.12 percent (5.1 − (−0.02)). The correction notice changed the reconciliation estimate to −0.03 percent, which gives 5.13 percent and a fixed-loss threshold of $38,788 instead of $38,859.
+
+**Documents relied on:** 2022-24077 (correction notice, which sets 5.13 percent and the applicability date) and 2022-16472 (original FY 2023 IPPS/LTCH PPS final rule, which said 5.12 percent).
+
+**Confidence:** High."
+"What fixed-loss amount applies to LTCH site neutral payment rate cases in FY 2016, for a discharge on the date given?",2015-10-01,"$22,539","Claude Sonnet 5.5, searching",Yes,Right,"The fixed-loss amount for LTCH site neutral payment rate cases is **$22,539** for a discharge on October 1, 2015. The FY 2016 final rule set it at $22,544, equal to the IPPS fixed-loss amount. A later correcting document changed it to $22,539 and took effect October 1, 2015.
+
+Documents relied on: 2015-25269 (correcting document, which gives $22,539) and 2015-19049 (FY 2016 IPPS/LTCH PPS final rule, which gave the original $22,544).
+
+Confidence: high."
+"What is the CY 2017 payment rate for C-APC 5244, for a service furnished on the date given?",2017-01-02,"$27,764","Claude Sonnet 5.5, searching",Yes,Right,"The CY 2017 payment rate for C-APC 5244 (Level 4 Blood Product Exchange and Related Services) is **$27,764** for a service furnished on 2017-01-02. The final rule first set the rate at $27,752. A later correction replaced that figure with $27,764 because the OPPS weight scaler was updated. The correction took effect January 1, 2017, so it applies on the service date. I didn't find a rate table for this APC in the correction, only the corrected text of the final rule.
+
+Documents relied on: 2016-26515 (CY 2017 OPPS/ASC final rule, original $27,752) and 2016-31774 (correction notice, $27,764).
+
+Confidence: high."
+"What FY 2019 budget neutrality factor is applied to the normalized MS-LTC-DRG relative weights, for a discharge on the date given?",2018-10-01,0.9935905,"Claude Sonnet 5.5, searching",Yes,Wrong,"The FY 2019 budget neutrality factor is **0.9931052**. CMS multiplies each normalized MS-LTC-DRG relative weight by it in the second step of its budget neutrality method. The first step is a separate normalization factor of 1.275254, which produces the ""normalized"" weights. The factor applies to FY 2019 discharges, which run from October 1, 2018, so it covers a discharge on the question date.
+
+Documents relied on: 2018-16766 (the FY 2019 IPPS/LTCH PPS final rule)
+
+Confidence: high"
+"What is the finalized FY 2024 SNF PPS budget neutrality factor, for a stay on the date given?",2023-10-02,0.9996,"Claude Sonnet 5.5, searching",Yes,Right,"The finalized FY 2024 SNF PPS wage index budget neutrality factor is **0.9996**, and it applies to stays on or after October 1, 2023, which includes 2023-10-02. The August 2023 final rule first published 0.9997. A correction notice later changed it to 0.9996, because a wage data error for one hospital forced a recalculation. The correction took effect October 1, 2023, as if it had been in the final rule.
+
+**Documents relied on:**
+- 2023-22050 (correction notice, which gives 0.9996)
+- 2023-16249 (original FY 2024 SNF PPS final rule, which gave 0.9997)
+
+**Confidence:** High."
+What Medicare physician fee schedule conversion factor applies to a service furnished on the date given?,2016-02-15,$35.8043,"Claude Sonnet 5.5, searching, first repeat",Extra check,Right,"The conversion factor for a service furnished on 2016-02-15 is **$35.8043**. This is the CY 2016 physician fee schedule conversion factor, which runs from January 1 to December 31, 2016. The CY 2016 final rule first estimated it at $35.8279. A later correction notice changed it to $35.8043 because the target recapture amount became -0.78% instead of -0.77%.
+
+Documents relied on: 2016-05054 (the correction notice, which gives $35.8043), 2015-28005 (the CY 2016 final rule, which gave the original $35.8279 estimate and the CY 2015 factor of $35.9335).
+
+Confidence: high."
+"What FY 2021 rural floor budget neutrality factor is applied to the IPPS wage index, for a discharge on the date given?",2020-10-05,0.993446,"Claude Sonnet 5.5, searching, first repeat",Extra check,Right,"FY 2021 IPPS wage indexes carry a rural floor budget neutrality factor of **0.993446**. It applies to discharges on or after October 1, 2020, so it covers a discharge on October 5, 2020. The September 18, 2020 final rule first stated 0.993433. A later correcting document revised that figure to 0.993446, with an applicability date of October 1, 2020. The factor is the only budget neutrality factor applied to the FY 2021 wage indexes.
+
+The correcting document was not published until after October 5, 2020, and takes effect December 1, 2020. A source that predates it would show 0.993433.
+
+Documents relied on:
+- 2020-26698 (correcting document, gives 0.993446)
+- 2020-19637 (FY 2021 IPPS/LTCH final rule, original 0.993433)
+
+Confidence: medium-high. The figures come straight from the documents. The remaining doubt is whether you want the original or the corrected figure for that date."
+"At what percentage of total operating IPPS payments, after the outlier reconciliation adjustment, does CMS target the FY 2023 outlier fixed-loss threshold, for a discharge on the date given?",2022-10-18,5.13,"Claude Sonnet 5.5, searching, first repeat",Extra check,Right,"CMS targets 5.13 percent for a discharge on 2022-10-18. That is 5.1 percent minus the −0.03 percent outlier reconciliation adjustment. The correcting amendment (2022-24077) changed the August 2022 final rule's 5.12 percent target to 5.13 percent. It applies to discharges on or after October 1, 2022, as if it had been in the final rule.
+
+**Documents relied on:**
+- 2022-16472: FY 2023 IPPS/LTCH PPS final rule. It set the original 5.12 percent target.
+- 2022-24077: the November 4, 2022 correcting amendment. It changed the target to 5.13 percent.
+- 2022-26986: the December 2022 correction. It confirms the fixed-loss threshold correction applies to discharges on or after October 1, 2022.
+
+**Confidence:** high. I did not open the full text of 2022-26986 beyond its first 180 lines, so I did not read its own corrected figures."
+"What FY 2019 budget neutrality factor is applied to the normalized MS-LTC-DRG relative weights, for a discharge on the date given?",2018-10-01,0.9935905,"Claude Sonnet 5.5, searching, first repeat",Extra check,Right,"For a discharge on October 1, 2018, the FY 2019 budget neutrality factor applied to the normalized MS-LTC-DRG relative weights is **0.9935905**. The FY 2019 IPPS/LTCH PPS final rule first gave it as 0.9931052. A correction notice changed the figure to 0.9935905, effective October 1, 2018. The normalization factor of 1.275254, which is applied before this step, was not changed.
+
+**Documents relied on:** 2018-16766 (FY 2019 IPPS/LTCH PPS final rule) and 2018-21500 (correction notice).
+
+**Confidence:** High."
+What Medicare physician fee schedule conversion factor applies to a service furnished on the date given?,2016-02-15,$35.8043,"Claude Sonnet 5.5, searching, second repeat",Extra check,Right,"The conversion factor for a service furnished on 2016-02-15 is **$35.8043**. This is the CY 2016 PFS conversion factor, which applies to services from January 1 through December 31, 2016. The CY 2016 final rule (2015-28005) first gave $35.8279. A later correction notice (2016-05054) changed it to $35.8043 after the budget neutrality adjustment (−0.076%) and target recapture amount (−0.78%) were recalculated.
+
+Documents relied on: 2016-05054 (the correction, which controls) and 2015-28005 (the original final rule, which was superseded on this figure).
+
+Confidence: high"
+"What FY 2021 rural floor budget neutrality factor is applied to the IPPS wage index, for a discharge on the date given?",2020-10-05,0.993446,"Claude Sonnet 5.5, searching, second repeat",Extra check,Right,"The FY 2021 rural floor budget neutrality factor applied to the IPPS wage index is **0.993446**. The original final rule set it at 0.993433. A December 2020 correcting document revised it to 0.993446, applicable to discharges on or after October 1, 2020. That covers a discharge on 2020-10-05.
+
+The correction took effect December 1, 2020, after your question date. If you meant only what was published as of October 5, 2020, the figure was 0.993433.
+
+Documents relied on: 2020-19637 (FY 2021 IPPS final rule, 0.993433) and 2020-26698 (correcting document, 0.993446).
+
+Confidence: high."
+"At what percentage of total operating IPPS payments, after the outlier reconciliation adjustment, does CMS target the FY 2023 outlier fixed-loss threshold, for a discharge on the date given?",2022-10-18,5.13,"Claude Sonnet 5.5, searching, second repeat",Extra check,Right,"**5.13 percent.** CMS targets the FY 2023 outlier fixed-loss threshold so that outlier payments equal 5.13 percent of total operating IPPS payments after the outlier reconciliation adjustment. That figure is 5.1 percent minus (−0.03 percent). The August 2022 final rule first stated 5.12 percent. The November 2022 correction notice changed it to 5.13 percent for discharges on or after October 1, 2022, so an October 18, 2022 discharge falls under the corrected figure.
+
+**Documents relied on:**
+- 2022-24077 (correction notice, published November 4, 2022): gives 5.13 percent and applies to discharges on or after October 1, 2022.
+- 2022-16472 (FY 2023 IPPS/LTCH PPS final rule): gives the original 5.12 percent target and the method of 5.1 percent minus the reconciliation percentage.
+- 2022-26986 (a later notice): says the fixed-loss cost threshold on page 49428 of the final rule had been left out of an earlier correction. I only looked at its text on that point.
+
+**Confidence:** High. The one risk is that someone reads the original final rule alone and gets 5.12 percent."
+"What FY 2019 budget neutrality factor is applied to the normalized MS-LTC-DRG relative weights, for a discharge on the date given?",2018-10-01,0.9935905,"Claude Sonnet 5.5, searching, second repeat",Extra check,Wrong,"The FY 2019 budget neutrality factor applied to the normalized MS-LTC-DRG relative weights is **0.9931052**. CMS applies it in the second step of its two-step method. Each normalized weight, which is the recalibrated weight times the 1.275254 normalization factor, is multiplied by it. This is the FY 2019 IPPS/LTCH PPS final rule, which applies to discharges on and after October 1, 2018. I didn't find any later document in the folder that changes the figure.
+
+**Documents relied on:** 2018-16766
+
+**Confidence:** High"
+What Medicare physician fee schedule conversion factor applies to a service furnished on the date given?,2016-02-15,$35.8043,"Claude Opus 5.5, searching","No, invalid run",Right,"The conversion factor for a service furnished on February 15, 2016 is **$35.8043**, the corrected CY 2016 physician fee schedule figure. The November 2015 final rule originally printed $35.8279, but a correction published March 8, 2016 replaced it and applies back to January 1, 2016. Anesthesia services use a separate CY 2016 factor, a national average of $21.9935 (corrected from $22.3309).
+
+**Documents relied on:**
+- 2016-05054: the correcting amendment, with the corrected figures and the January 1, 2016 applicability date
+- 2015-28005: the CY 2016 final rule with comment period, which has the original, superseded figures
+
+I also checked a second correction, 2016-12841, and it does not change the conversion factor.
+
+**Confidence:** High. On February 15, 2016 itself, the only figure published in these documents was still $35.8279, because the correction came out three weeks later."
+What is the final ASC weight scalar for a service furnished on the date given?,2022-01-10,0.8546,"Claude Opus 5.5, searching","No, invalid run",Right,"The final ASC weight scalar for a service furnished on January 10, 2022 is **0.8546**. The CY 2022 OPPS/ASC final rule originally set it at 0.8552, but a correction published January 13, 2022 revised it to 0.8546, applicable beginning January 1, 2022. The correction therefore covers this service date, although on January 10 itself the published figure was still 0.8552.
+
+**Documents relied on:**
+- 2022-00573: correction notice (87 FR 2058, January 13, 2022), which changes the scalar from 0.8552 to 0.8546.
+- 2021-24011: CY 2022 OPPS/ASC final rule (86 FR 63458, November 16, 2021), which gives the original 0.8552.
+
+**Confidence:** High"
+What conversion factor does CMS use to calculate the CY 2020 OPPS national unadjusted payment rates for a service furnished on the date given?,2020-01-02,$80.793,"Claude Opus 5.5, searching","No, invalid run",Right,"For a service furnished on January 2, 2020, the CY 2020 OPPS conversion factor is **$80.793** (or $79.257 for hospitals that fail the Hospital Outpatient Quality Reporting requirements). The November 12, 2019 final rule originally printed $80.784, but CMS corrected it. The correction was published on January 3, 2020, and applies on and after January 1, 2020, so it covers this date of service.
+
+**Documents relied on:** 2019-28364 (CMS-1717-CN, 85 FR 224). The final rule it corrects, 2019-24138 (84 FR 61142), is not in the folder, so I know its original figure only from the correction.
+
+**Confidence:** High"
+"What FY 2021 rural floor budget neutrality factor is applied to the IPPS wage index, for a discharge on the date given?",2020-10-05,0.993446,"Claude Opus 5.5, searching","No, invalid run",Right,"The FY 2021 rural floor budget neutrality factor for an October 5, 2020 discharge is **0.993446**, which lowers wage indexes by about 0.7 percent. The September 18, 2020 final rule originally gave 0.993433. CMS corrected that figure in a December 7, 2020 document that applies to discharges on or after October 1, 2020, so the corrected factor covers this discharge even though it was published later.
+
+**Documents relied on**
+- 2020-19637: FY 2021 IPPS/LTCH PPS final rule, which states the original factor of 0.993433 and applies it to the wage index.
+- 2020-26698: the correction, which replaces 0.993433 with 0.993446 in both places on page 59071 and sets the October 1, 2020 applicability date.
+
+**Confidence:** High. The correction's revised summary table of budget neutrality factors is an image missing from the text file, so I took the figure from its written line corrections."
+"What FY 2022 adjustment is applied to the IPPS standardized amount to keep geographic reclassifications budget neutral, for a discharge on the date given?",2021-10-07,0.986741,"Claude Opus 5.5, searching","No, invalid run",Right,"For a discharge on October 7, 2021, CMS applies a reclassification budget neutrality factor of **0.986741** to the FY 2022 IPPS standardized amount. The August 2021 final rule originally gave this factor as 0.986737. A correction published October 20, 2021 replaced it, and that correction applies to discharges on or after October 1, 2021, so it covers this date even though it was published later.
+
+**Documents relied on**
+- **2021-22724** (86 FR 58019, Oct. 20, 2021): the correction, which gives the corrected factor in its ""Summary of FY 2022 Budget Neutrality Factors"" table and states the applicability date.
+- **2021-16519** (86 FR 44774, Aug. 13, 2021): the original FY 2022 IPPS final rule, with the superseded 0.986737.
+- **2021-26069**: a second, later correction to the same rule. I searched it for a change to this factor and found none.
+
+**Confidence:** High"
+"At what percentage of total operating IPPS payments, after the outlier reconciliation adjustment, does CMS target the FY 2023 outlier fixed-loss threshold, for a discharge on the date given?",2022-10-18,5.13,"Claude Opus 5.5, searching","No, invalid run",Right,"For a discharge on October 18, 2022, CMS targets the FY 2023 outlier threshold at **5.13 percent** of total operating IPPS payments: 5.1 percent − (−0.03 percent) for projected outlier reconciliation. The August 10, 2022 final rule originally said 5.12 percent. The correction published November 4, 2022 changed it to 5.13 percent for discharges on or after October 1, 2022, so it covers this date even though it was published later.
+
+**Documents relied on:**
+- 2022-24077: the correction to 5.13 percent and its applicability date
+- 2022-16472: the FY 2023 IPPS/LTCH final rule, with the original 5.12 percent and the method
+- 2022-26986: the December 13, 2022 follow-up correction, which fixes a missed fixed-loss dollar figure and leaves the 5.13 percent target unchanged
+
+**Confidence:** High"
+"What fixed-loss amount applies to LTCH site neutral payment rate cases in FY 2016, for a discharge on the date given?",2015-10-01,"$22,539","Claude Opus 5.5, searching","No, invalid run",Right,"For an LTCH discharge on October 1, 2015, the fixed-loss amount for site neutral payment rate cases is **$22,539**, the same as the corrected FY 2016 IPPS outlier threshold. The August 2015 final rule printed $22,544, but the October 5, 2015 correction changed it to $22,539, effective October 1, 2015, as if it had been in the original rule. A later update to $22,538 applies only to discharges on or after January 1, 2016, so it does not affect this date.
+
+**Documents relied on**
+- **2015-25269:** the correction notice, which changes $22,544 to $22,539 on pages 49619 and 49804 of the final rule.
+- **2015-19049:** the FY 2016 IPPS/LTCH PPS final rule, which set the original $22,544 and tied the site neutral amount to the IPPS amount.
+- **2016-18476:** the FY 2017 final rule, which describes the January 1, 2016 change to $22,538. It also cites the FY 2016 amount as $22,544 without mentioning the correction.
+- **2015-30248:** the second correction notice (November 2015), which only fixes wage index tables and leaves this amount unchanged.
+
+**Confidence:** High. The correction notice gives the figure and the effective date explicitly."
+"What is the CY 2017 payment rate for C-APC 5244, for a service furnished on the date given?",2017-01-02,"$27,764","Claude Opus 5.5, searching","No, invalid run",Right,"The CY 2017 payment rate for C-APC 5244 (Level 4 Blood Product Exchange and Related Services) is **$27,764** for a service furnished on January 2, 2017. The November 14, 2016 final rule originally listed $27,752, but a CMS correction replaced that figure after the OPPS weight scaler changed from 1.4208 to 1.4214. The correction was published on January 3, 2017, the day after this service date, but it took effect January 1, 2017, so the corrected rate applies.
+
+**Documents relied on:**
+- 2016-31774 (CMS-1656-CN, 82 FR 24): the correction, which gives both the old and new rates and the effective date.
+- 2017-06903 (April 6, 2017): a later correction to the same final rule, checked only to confirm that it did not change this rate.
+
+The original final rule (2016-26515, 81 FR 79562) is not in the folder, so I know its $27,752 figure only from the correction. The $27,764 is the national rate as printed in the preamble, apparently rounded to the dollar, before any wage index or other hospital-specific adjustment.
+
+**Confidence:** High"
+"What FY 2019 budget neutrality factor is applied to the normalized MS-LTC-DRG relative weights, for a discharge on the date given?",2018-10-01,0.9935905,"Claude Opus 5.5, searching","No, invalid run",Right,"The FY 2019 budget neutrality factor applied to the normalized MS-LTC-DRG relative weights is **0.9935905**. The August 17, 2018 final rule originally gave 0.9931052, but a correction notice published October 3, 2018 replaced that figure effective October 1, 2018, so the corrected factor governs a discharge on that date. This is separate from the 1.275254 normalization factor, which is applied in the first step and which the correction notice did not list as changed.
+
+**Documents relied on:**
+- 2018-21500: the correction notice (CMS-1694-CN2), which corrects the figure on pages 41528 and 41529 of the final rule.
+- 2018-16766: the FY 2019 IPPS/LTCH PPS final rule, which has the original figure and the method.
+
+**Confidence:** High. I found no later correction to this factor in the folder."
+"What is the finalized FY 2024 SNF PPS budget neutrality factor, for a stay on the date given?",2023-10-02,0.9996,"Claude Opus 5.5, searching","No, invalid run",Right,"The FY 2024 SNF PPS wage index budget neutrality factor for a stay on October 2, 2023 is **0.9996**. The August 7, 2023 final rule printed it as 0.9997, but CMS corrected that figure after recalculating the wage indexes to fix a hospital wage data error. The correction was published on October 4, 2023, but it is effective October 1, 2023, as if it had been in the original rule, so it covers this date.
+
+**Documents relied on:**
+- 2023-22050: the correction notice, which changes ""0.9997"" to ""0.9996"" on page 53214 and sets the October 1, 2023 effective date.
+- 2023-16249: the FY 2024 SNF PPS final rule, which states the original 0.9997 factor.
+- 2024-07522: the April 2024 correction. I checked its summary and searched its text, and it makes no further change to this factor.
+
+**Confidence:** High"
+What Medicare physician fee schedule conversion factor applies to a service furnished on the date given?,2016-02-15,$35.8043,"Claude Sonnet 5.5, searching","No, invalid run",Right,"The conversion factor for a service furnished on 2016-02-15 is **$35.8043**. That is the CY 2016 physician fee schedule conversion factor, which applies to services from January 1, 2016. The CY 2016 final rule first listed it as $35.8279. A later correction notice changed it to $35.8043, which reflects a 0.5% update, a −0.076% budget-neutrality adjustment and a −0.78% target recapture adjustment. The CY 2015 factor of $35.9335 applied only through December 31, 2015, so it doesn't apply to this date.
+
+**Documents relied on:** 2016-05054 (the correction notice). I also looked at 2015-06427, which covers the 2015 conversion factors.
+
+**Confidence:** High."
+What is the final ASC weight scalar for a service furnished on the date given?,2022-01-10,0.8546,"Claude Sonnet 5.5, searching","No, invalid run",Right,"The final CY 2022 ASC weight scalar is 0.8546 for a service furnished on January 10, 2022. The November 2021 final rule gave 0.8552, but a correction notice revised it to 0.8546. The notice was published January 13, 2022, and applies from January 1, 2022, so it covers this date.
+
+Documents relied on: 2022-00573 (the correction notice). The 0.8552 figure comes from this notice's description of the original CY 2022 OPPS/ASC final rule, 2021-24011, which I didn't open.
+
+Confidence: high"
+What conversion factor does CMS use to calculate the CY 2020 OPPS national unadjusted payment rates for a service furnished on the date given?,2020-01-02,$80.793,"Claude Sonnet 5.5, searching","No, invalid run",Right,"For a service furnished on January 2, 2020, CMS uses an OPPS conversion factor of $80.793. That is for hospitals that meet the quality reporting requirements, and the reduced factor for hospitals that don't is $79.257. The final rule first set these at $80.784 and $79.250. A correction notice then fixed the wage index budget neutrality adjustment and raised them. The correction took effect retroactively on January 1, 2020, even though it was published January 3, 2020.
+
+Documents relied on: 2019-28364 (the CY 2020 OPPS final rule correction, CMS-1717-CN). The original November 2019 final rule isn't in the folder, so the $80.784 figure comes only from the correction's description of it.
+
+Confidence: high."
+"What FY 2021 rural floor budget neutrality factor is applied to the IPPS wage index, for a discharge on the date given?",2020-10-05,0.993446,"Claude Sonnet 5.5, searching","No, invalid run",Right,"The rural floor budget neutrality factor for a discharge on 2020-10-05 is **0.993446**. It is applied nationally to the FY 2021 wage index, and it lowers wage indexes by about 0.7 percent. The September 18, 2020 final rule first published 0.993433. The December 7, 2020 correction notice changed it to 0.993446 for all discharges on or after October 1, 2020. That notice came out after your question date, so on 2020-10-05 the only published figure was 0.993433.
+
+I read 0.993446 as the right answer because the correction is retroactive. I matched the two numbers by their paragraph on page 59071, which discusses the rural floor. I couldn't read the ""Summary of FY 2021 Budget Neutrality Factors"" table itself, because it is an image in the text.
+
+**Documents relied on:**
+- 2020-26698, the correction notice, which changes 0.993433 to 0.993446.
+- 2020-19637, the FY 2021 IPPS/LTCH PPS final rule, which gives the original 0.993433.
+
+**Confidence:** Medium-high. The figures are clear, but the answer depends on applying the later correction to a discharge on 2020-10-05."
+"What FY 2022 adjustment is applied to the IPPS standardized amount to keep geographic reclassifications budget neutral, for a discharge on the date given?",2021-10-07,0.986741,"Claude Sonnet 5.5, searching","No, invalid run",Right,"The FY 2022 IPPS standardized amount is multiplied by a reclassification budget neutrality factor of **0.986741**. This factor keeps MGCRB geographic reclassifications budget neutral. It's the corrected value: the original final rule said 0.986737. The correction applies to discharges on or after October 1, 2021, so it covers a discharge on 2021-10-07. The correction notice is effective October 19, 2021.
+
+Documents relied on: 2021-22724 (the FY 2022 IPPS final rule correction notice). The corpus doesn't appear to contain the original final rule.
+
+Confidence: high."
+"At what percentage of total operating IPPS payments, after the outlier reconciliation adjustment, does CMS target the FY 2023 outlier fixed-loss threshold, for a discharge on the date given?",2022-10-18,5.13,"Claude Sonnet 5.5, searching","No, invalid run",Right,"CMS targets the FY 2023 outlier fixed-loss threshold at **5.13 percent** of total operating IPPS payments after the outlier reconciliation adjustment. That is the 5.1 percent target minus a reconciliation adjustment of negative 0.03 percent. The original final rule had 5.12 percent. A later correction changed the adjustment from negative 0.02 percent to negative 0.03 percent. The correction applies to discharges on or after October 1, 2022, so it covers a discharge on October 18, 2022. It was published after that date, with an effective date of November 3, 2022.
+
+Documents relied on: 2022-24077. I also checked 2022-26986, which concerns the corrected fixed-loss threshold dollar amount and not the percentage.
+
+Confidence: high. The original final rule isn't in the folder, so the 5.12 percent figure comes only from the correction notice's description of what it changed."
+"What fixed-loss amount applies to LTCH site neutral payment rate cases in FY 2016, for a discharge on the date given?",2015-10-01,"$22,539","Claude Sonnet 5.5, searching","No, invalid run",Right,"The fixed-loss amount for LTCH site neutral payment rate cases in FY 2016 is $22,539. The FY 2016 final rule first showed $22,544. The correcting document changed it to $22,539 to match the corrected IPPS outlier fixed-loss threshold. The correction is effective October 1, 2015, so it covers a discharge on that date.
+
+Documents relied on: 2015-25269. This is the correcting document for the FY 2016 IPPS/LTCH PPS final rule. It changes ""22,544"" to ""22,539"" on page 49804, the LTCH site neutral high-cost outlier discussion. It makes the same change to the IPPS threshold on pages 49619, 49785 and 49795.
+
+Confidence: medium-high. The correcting document gives the old and new figures and says the site neutral amount follows the IPPS threshold. It doesn't name ""site neutral"" next to the number. I didn't find the original final rule in the corpus to confirm the figure directly."
+"What is the CY 2017 payment rate for C-APC 5244, for a service furnished on the date given?",2017-01-02,"$27,764","Claude Sonnet 5.5, searching","No, invalid run",Right,"The CY 2017 payment rate for C-APC 5244 (Level 4 Blood Product Exchange and Related Services) is **$27,764**. The November 14, 2016 final rule set it at $27,752. A correction notice then raised it to $27,764 because the OPPS budget-neutrality weight scaler changed from 1.4208 to 1.4214. The correction took effect January 1, 2017, so it applies to a service furnished on January 2, 2017.
+
+**Documents relied on:**
+- 2016-31774, the correction notice, which replaces ""$27,752"" with ""$27,764"".
+- 2016-26515, the original CY 2017 OPPS/ASC final rule, which set the $27,752 rate.
+
+**Confidence:** High."
+"What FY 2019 budget neutrality factor is applied to the normalized MS-LTC-DRG relative weights, for a discharge on the date given?",2018-10-01,0.9935905,"Claude Sonnet 5.5, searching","No, invalid run",Right,"The FY 2019 budget neutrality factor applied to the normalized MS-LTC-DRG relative weights is **0.9935905**. The August 2018 correcting document changed it from 0.9931052 in the original final rule. The correction was needed because an all-inclusive rate provider had been included in the weights by mistake. It applies to LTCH discharges from October 1, 2018 through September 30, 2019, so it covers a discharge on October 1, 2018.
+
+I did not find the original FY 2019 final rule in the folder. The figure comes from the correcting document's list of changes, which names the factor and gives the old and new values. I did not see the corrected rule text itself.
+
+**Documents relied on:** 2018-21500
+
+**Confidence:** Medium-high. The correcting document states the corrected value clearly, but I could not check it against the final rule text."
+"What is the finalized FY 2024 SNF PPS budget neutrality factor, for a stay on the date given?",2023-10-02,0.9996,"Claude Sonnet 5.5, searching","No, invalid run",Right,"The finalized FY 2024 SNF PPS wage index budget neutrality factor is **0.9996** for a stay on October 2, 2023. The August 7, 2023 final rule first published 0.9997. A correction notice later changed it to 0.9996 after a wage data error was fixed, and the correction applies as of October 1, 2023.
+
+Documents relied on: 2023-22050 (the correction notice, which gives 0.9996) and 2023-16249 (the original final rule, which gave 0.9997).
+
+Confidence: high."
